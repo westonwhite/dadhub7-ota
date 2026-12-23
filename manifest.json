@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.12-app.bin",
-  "size": 2290368,
-  "sha256": "28708c04b9909738f95c500b5be0dbf27fa6f9414bff3859b5ccd06c43637ec8",
+  "version": "1.0.13",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.13-app.bin",
+  "size": 2300528,
+  "sha256": "a8197a3d7e0350a2c803d68647aa755d7fb0cb60f70bc41f29065fb080a140f5",
   "reboot_seq": 0,
-  "notes": "Automatic OTA check once per morning (3:00-3:15 AM local, per-device minute, once-per-day guard) plus one check after boot; removed the 4-hour interval. Setup Check for Update button, Auto toggle (default ON), remote reboot_seq and v1.0.11 night screen-off fixes kept. Long-uptime hygiene: daily clean reboot 3:30-3:45 AM while the screen is off (uptime > 12 h, no touch for 5 min, no OTA), low-internal-heap safety restart, night restarts boot back dark; news scratch released on empty refresh."
+  "notes": "KCGC Crystal River and KCLW Clearwater Airpark METARs always fetched by station id (aviationweather.gov drops them from large Southeast bbox answers) and drawn on top of aircraft/banners with bold label chips on every map view and the Wx radar map; Tampa Bay 'Updated' pill moved off KCGC, South FL pill moved off the legend. Radar now loads as one IEM NEXRAD WMS image per view (chunked replies de-chunked, tile fallback kept). FAA TFR polygons on all map views and Wx with a TFR count chip. All v1.0.12 features kept."
 }
