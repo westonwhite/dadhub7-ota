@@ -1,7 +1,8 @@
 {
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.10-app.bin",
-  "size": 2285072,
-  "sha256": "29312f0f341efe85b613754d44e23ccf8c98fb09e1732feaee75f2d11170af88",
-  "notes": "Weather radar now drawn as an opaque basemap+radar composite (plain RGB565 path) with IEM NEXRAD green/yellow/red first and RainViewer fallback, plus a radar status badge (scan time, Rain/Clear/error) on the Map and WX pages. Main tab: memo strip plus the 3 newest fly-ins shown in the bottom-right box, current weather strip (icon, temp, condition, wind, humidity), lighter navy mini flight radar."
+  "version": "1.0.11",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.11-app.bin",
+  "size": 2288544,
+  "sha256": "96448aa06900c0005b3b8eaa03d1961e5c41fa475a77730111f1972e4a355814",
+  "reboot_seq": 0,
+  "notes": "Zero-touch automatic OTA updates (2 min after Wi-Fi, every 4 hr, and ~3 AM overnight, with Setup Auto toggle, ESP32-S3 header + SHA-256 verification, and 6-hour failure backoff); remote OTA reboot via manifest reboot_seq; hardened night screen-off (CH422G I2C retry + 10s dark backlight re-assert, opaque black overlay when off, 80ms touch debounce to stop phantom 4 AM wakes)."
 }
