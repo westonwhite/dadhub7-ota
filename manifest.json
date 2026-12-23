@@ -1,7 +1,7 @@
 {
   "version": "1.0.10",
   "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.10-app.bin",
-  "size": 2285024,
-  "sha256": "86a499379560219534cb3b92f83a8be755e94fa689ee1dc9599ae9a8e1a7445c",
+  "size": 2285072,
+  "sha256": "29312f0f341efe85b613754d44e23ccf8c98fb09e1732feaee75f2d11170af88",
   "notes": "Weather radar now drawn as an opaque basemap+radar composite (plain RGB565 path) with IEM NEXRAD green/yellow/red first and RainViewer fallback, plus a radar status badge (scan time, Rain/Clear/error) on the Map and WX pages. Main tab: memo strip plus the 3 newest fly-ins shown in the bottom-right box, current weather strip (icon, temp, condition, wind, humidity), lighter navy mini flight radar."
 }
