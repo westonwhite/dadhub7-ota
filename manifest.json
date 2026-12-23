@@ -1,5 +1,7 @@
 {
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.8-app.bin",
-  "sha256": "4ccadf3d441e1f391ebaaae4fcc02b484c4bdc3dbf0496158d3363e9b6bdd38c"
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.9-app.bin",
+  "size": 2279136,
+  "sha256": "043810b04b59eb10a1a79c66275532d499226f234fb0bbc464af18874d45bf5f",
+  "notes": "Fix weather radar rendering (LVGL RGB565A8 + IEM NEXRAD fallback), fix GOES-19 cloud imagery (PSRAM-safe 460x460 decode + priority fetch), nationwide dynamic bbox METARs, Main tab US coastline/state outline + bigger closest plane, clickable Fly-In/Holiday/Event detail view."
 }
