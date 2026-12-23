@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.9-app.bin",
-  "size": 2279136,
-  "sha256": "043810b04b59eb10a1a79c66275532d499226f234fb0bbc464af18874d45bf5f",
-  "notes": "Fix weather radar rendering (LVGL RGB565A8 + IEM NEXRAD fallback), fix GOES-19 cloud imagery (PSRAM-safe 460x460 decode + priority fetch), nationwide dynamic bbox METARs, Main tab US coastline/state outline + bigger closest plane, clickable Fly-In/Holiday/Event detail view."
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.10-app.bin",
+  "size": 2285024,
+  "sha256": "86a499379560219534cb3b92f83a8be755e94fa689ee1dc9599ae9a8e1a7445c",
+  "notes": "Weather radar now drawn as an opaque basemap+radar composite (plain RGB565 path) with IEM NEXRAD green/yellow/red first and RainViewer fallback, plus a radar status badge (scan time, Rain/Clear/error) on the Map and WX pages. Main tab: memo strip plus the 3 newest fly-ins shown in the bottom-right box, current weather strip (icon, temp, condition, wind, humidity), lighter navy mini flight radar."
 }
