@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.11-app.bin",
-  "size": 2288544,
-  "sha256": "96448aa06900c0005b3b8eaa03d1961e5c41fa475a77730111f1972e4a355814",
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.12-app.bin",
+  "size": 2290368,
+  "sha256": "28708c04b9909738f95c500b5be0dbf27fa6f9414bff3859b5ccd06c43637ec8",
   "reboot_seq": 0,
-  "notes": "Zero-touch automatic OTA updates (2 min after Wi-Fi, every 4 hr, and ~3 AM overnight, with Setup Auto toggle, ESP32-S3 header + SHA-256 verification, and 6-hour failure backoff); remote OTA reboot via manifest reboot_seq; hardened night screen-off (CH422G I2C retry + 10s dark backlight re-assert, opaque black overlay when off, 80ms touch debounce to stop phantom 4 AM wakes)."
+  "notes": "Automatic OTA check once per morning (3:00-3:15 AM local, per-device minute, once-per-day guard) plus one check after boot; removed the 4-hour interval. Setup Check for Update button, Auto toggle (default ON), remote reboot_seq and v1.0.11 night screen-off fixes kept. Long-uptime hygiene: daily clean reboot 3:30-3:45 AM while the screen is off (uptime > 12 h, no touch for 5 min, no OTA), low-internal-heap safety restart, night restarts boot back dark; news scratch released on empty refresh."
 }
