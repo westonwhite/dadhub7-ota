@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.14-app.bin",
-  "size": 2303264,
-  "sha256": "f52f153a21d0fd168bee623c7102c6acb21d6c8d927700b3d780002001e65613",
+  "version": "1.0.15",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.15-app.bin",
+  "size": 2309008,
+  "sha256": "4fb6b7b6c39aa0b8912d7cb8f3c16f16bcc0d8ce9d20b1bd4a13cb5beb44cec4",
   "reboot_seq": 0,
-  "notes": "METARs: KCGC/KCLW/1A5 and home-area stations fetched by id first and shown within seconds; METARs and radar now go first after boot instead of waiting behind photos/news. Radar: IEM WMS asked for palette PNG (the RGBA image failed to decode on the ESP32, leaving 'Radar loading'); failed radar retries every 30 s and shows the error instead of 'Radar loading' forever. 1A5 Franklin NC gets the same white halo + bold chip as KCGC/KCLW. South FL 'Updated' pill moved to mid-left over the Gulf, clear of the Keys. Main screen shows the closest plane's picture right of the clock. Settings: Power Off button (tap twice) turns the screen and Wi-Fi off; double-tap the screen to wake."
+  "notes": "Main: plane picture moved off the clock and placed beside the closest-plane info under the mini radar; aircraft type shown first, then tail number, altitude and distance; Open Map is now a small Map button. Radar: Iowa State and NOAA radar images arrive with no Content-Length and close the secure connection abruptly; if the hub marked that download as cut short, the image was thrown away and the slow tile fallbacks kept the screen on 'Radar loading'. A PNG that ends with its IEND chunk is now accepted. Radar runs before the HTTPS backoff and is never held by it, NOAA and RainViewer are backups, the tile fallback stops after 25 s, and the status pill shows the current radar stage or the exact failure instead of 'Radar loading'."
 }
