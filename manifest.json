@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.17-app.bin",
-  "size": 2312400,
-  "sha256": "7f61bf977665f8fee92daad33a1f421e8d97ecc4a06b3bd8d60a3c386b5b4e99",
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.18-app.bin",
+  "size": 2314080,
+  "sha256": "0bdab54502424af0f8ca5dbd12f9bb576a5e953df12976ad870facf2463347cf",
   "reboot_seq": 0,
-  "notes": "Fixes v1.0.16 showing 'Rain' with no radar, only the pinned METARs, and 'TFR ...' stuck. Off-screen maps are released again to free PSRAM, the Map and Wx tabs share one radar composite buffer reserved at boot, and if it still cannot be allocated the radar is blended into the map itself. Bulk METARs retry every 60 s after a failure instead of waiting 10 min, and TFRs load right after METARs."
+  "notes": "Fixes NC/TB/SF basemaps showing blank blue or the Southeast map when switching presets: only the basemap on screen stays in PSRAM, stale radar composites are hidden on a preset switch, and Southeast is never shown in place of another preset. Main tab: weather beside the clock, AM/PM by the date, bigger aircraft type on up to two lines, plain Map button. Tide chart uses Halls River bridge (Homosassa River). Compact KCGC METAR in the top bar. Forecast day names no longer clipped. Renamed Smitty's Dash."
 }
