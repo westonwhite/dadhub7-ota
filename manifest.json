@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.16-app.bin",
-  "size": 2309920,
-  "sha256": "934a20f94cec275be5872cb6a41df2e0fcfad50e81b4f7c6b5499414a68a7c93",
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.17-app.bin",
+  "size": 2312400,
+  "sha256": "7f61bf977665f8fee92daad33a1f421e8d97ecc4a06b3bd8d60a3c386b5b4e99",
   "reboot_seq": 0,
-  "notes": "Radar fix for 'Radar err: no PSRAM': the radar overlay needed one 936 KB PSRAM block, which no longer fit. It is now stored at the radar image's own size (384 KB, 546 KB for Nature Coast) and reserved right after the UI starts; the screen scales it up when drawing. If memory ever runs short, the error shows free and largest PSRAM KB."
+  "notes": "Fixes v1.0.16 showing 'Rain' with no radar, only the pinned METARs, and 'TFR ...' stuck. Off-screen maps are released again to free PSRAM, the Map and Wx tabs share one radar composite buffer reserved at boot, and if it still cannot be allocated the radar is blended into the map itself. Bulk METARs retry every 60 s after a failure instead of waiting 10 min, and TFRs load right after METARs."
 }
