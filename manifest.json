@@ -1,8 +1,8 @@
 {
   "version": "1.0.18",
   "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.18-app.bin",
-  "size": 2314080,
-  "sha256": "0bdab54502424af0f8ca5dbd12f9bb576a5e953df12976ad870facf2463347cf",
+  "size": 2314096,
+  "sha256": "82c9a2a6908f43f71f296e9858b1da4839fb8449141300b66259e4c719a270ed",
   "reboot_seq": 0,
   "notes": "Fixes NC/TB/SF basemaps showing blank blue or the Southeast map when switching presets: only the basemap on screen stays in PSRAM, stale radar composites are hidden on a preset switch, and Southeast is never shown in place of another preset. Main tab: weather beside the clock, AM/PM by the date, bigger aircraft type on up to two lines, plain Map button. Tide chart uses Halls River bridge (Homosassa River). Compact KCGC METAR in the top bar. Forecast day names no longer clipped. Renamed Smitty's Dash."
 }
