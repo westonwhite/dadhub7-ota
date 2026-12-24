@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.19-app.bin",
-  "size": 2317424,
-  "sha256": "9be80c92a85f01984bb03797f2729711750192fb129e4fafc15768dca3184621",
+  "version": "1.0.20",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.20-app.bin",
+  "size": 2318000,
+  "sha256": "cfdbcd54521cb610e451a8accfd78e7bc7924633c1e240cfe80ae6f47f2390eb",
   "reboot_seq": 0,
-  "notes": "Local weather is labeled Homosassa (Main weather, 4-Day Forecast header and pill), forecast point moved to Homosassa. Closest-plane card: larger aircraft type across the card, altitude, ground speed and distance in larger text. Fly-Ins list split into Upcoming Events (dated Florida fly-ins) and Cool Places to Fly. Fixes Smitty's Dash / Main title spacing."
+  "notes": "Main weather no longer shows 'See METAR': the condition comes from the KCGC METAR sky/weather, else today's forecast. Top bar: aircraft count pill moved left and the KCGC METAR given more room."
 }
