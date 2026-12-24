@@ -1,8 +1,8 @@
 {
-  "version": "1.0.20",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.20-app.bin",
-  "size": 2318000,
-  "sha256": "cfdbcd54521cb610e451a8accfd78e7bc7924633c1e240cfe80ae6f47f2390eb",
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.21-app.bin",
+  "size": 2318080,
+  "sha256": "05f2f7fed247a2ea1e40367368c8ef49a6b0b9ec4857fdac6605068d73e55851",
   "reboot_seq": 0,
-  "notes": "Main weather no longer shows 'See METAR': the condition comes from the KCGC METAR sky/weather, else today's forecast. Top bar: aircraft count pill moved left and the KCGC METAR given more room."
+  "notes": "Power Off fix: the screen no longer turns itself back on a few seconds after Power Off. Waking now needs two deliberate taps (each held at least 80 ms) within 1.5 s, and touches in the first 2 s after Power Off are ignored."
 }
