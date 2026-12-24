@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.15-app.bin",
-  "size": 2309008,
-  "sha256": "4fb6b7b6c39aa0b8912d7cb8f3c16f16bcc0d8ce9d20b1bd4a13cb5beb44cec4",
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/westonwhite/dadhub7-ota/main/DadHub7-v1.0.16-app.bin",
+  "size": 2309920,
+  "sha256": "934a20f94cec275be5872cb6a41df2e0fcfad50e81b4f7c6b5499414a68a7c93",
   "reboot_seq": 0,
-  "notes": "Main: plane picture moved off the clock and placed beside the closest-plane info under the mini radar; aircraft type shown first, then tail number, altitude and distance; Open Map is now a small Map button. Radar: Iowa State and NOAA radar images arrive with no Content-Length and close the secure connection abruptly; if the hub marked that download as cut short, the image was thrown away and the slow tile fallbacks kept the screen on 'Radar loading'. A PNG that ends with its IEND chunk is now accepted. Radar runs before the HTTPS backoff and is never held by it, NOAA and RainViewer are backups, the tile fallback stops after 25 s, and the status pill shows the current radar stage or the exact failure instead of 'Radar loading'."
+  "notes": "Radar fix for 'Radar err: no PSRAM': the radar overlay needed one 936 KB PSRAM block, which no longer fit. It is now stored at the radar image's own size (384 KB, 546 KB for Nature Coast) and reserved right after the UI starts; the screen scales it up when drawing. If memory ever runs short, the error shows free and largest PSRAM KB."
 }
